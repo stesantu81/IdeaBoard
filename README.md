@@ -65,3 +65,5 @@ Supporto a più lingue
 Autore
 
 Stefano Santulli, in transizione verso il web design e lo sviluppo front-end. Questo è il secondo di tre progetti di portfolio.
+
+Copyright © 2026 [Stefano Santulli]. Tutti i diritti riservati. Questo codice è pubblicato esclusivamente a scopo dimostrativo e di portfolio; non è consentita la copia, la modifica o la distribuzione.
